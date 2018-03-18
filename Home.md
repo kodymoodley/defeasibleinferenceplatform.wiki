@@ -1,15 +1,20 @@
+## Introduction
 
-The DIP Plugin is a [DLQueryTab](https://protegewiki.stanford.edu/wiki/DLQueryTab)-style plugin for the [Protégé Desktop Ontology Editor](http://protege.stanford.edu) (version 5.0 and higher) allowing users to specify which SubClass axioms in their ontologies should hold "in general" but permit exceptions. For example, Student SubClassOf not (pays some Tax) does not permit exceptions like: EmployedStudent SubClassOf Student and (pays some Tax) because EmployedStudent would be unsatisfiable in such an ontology. However, in DIP one is able to "flag" the former axiom to be defeasible (susceptible to be overuled). 
+The DIP Plugin is a [DLQueryTab](https://protegewiki.stanford.edu/wiki/DLQueryTab)-style plugin for the [Protégé Desktop Ontology Editor](http://protege.stanford.edu) (version 5.0 and higher) allowing users to specify which SubClass axioms in their ontologies should hold "in general" but permit exceptions. For example: `Student SubClassOf not (pays some Tax)` does not permit exceptions like `EmployedStudent SubClassOf Student and (pays some Tax)` because `EmployedStudent` would be unsatisfiable. However, in DIP one is able to "flag" the former axiom to be _defeasible_ (susceptible to overruling). 
 
- DIP is then able to provide reasoning services that derive sensible conclusions with these statements. In particular, DIP allows the user to:
+DIP is then able to provide reasoning services that derive sensible conclusions with these statements. In particular, DIP allows the user to:
 
-* Toggle SubClass axioms in the ontology to be treated as generalisations (called defeasible SubClass axioms).
+* Toggle SubClass axioms in the ontology to be treated as defeasible.
 
-* Identify the class expressions violating defeasible SubClass axioms (these expressions are called exceptions).
+* Identify class expressions violating defeasible SubClass axioms (i.e. the exceptions).
 
-* Find all _named_ SuperClasses of a user-specified class expression, in ontologies containing defeasible SubClass axioms.
+* Find all _named_ SuperClasses of a user-specified class expression.
 
-* View all defeasible SubClass axioms in a view, separately from the rest of the ontology.
+* Find all _instances_ of a user-specified class expression.
+
+* View all defeasible SubClass axioms separately from the rest of the ontology.
+
+## Getting Started
 
 The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item.
 
