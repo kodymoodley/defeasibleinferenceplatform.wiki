@@ -10,6 +10,6 @@ In particular, DIP allows the user to:
 
 * View all defeasible and regular SubClass axioms in the ontology in separate views.
 
-The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item.
+The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item.
 
 <!--The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.-->
