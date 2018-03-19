@@ -1,5 +1,3 @@
-## Introduction
-
 The DIP Plugin is a [DLQueryTab](https://protegewiki.stanford.edu/wiki/DLQueryTab)-style plugin for the [Protégé Desktop Ontology Editor](http://protege.stanford.edu) (version 5.0 and higher) allowing users to specify which SubClass axioms in their ontologies should hold "in general" but permit exceptions. For example: `Student SubClassOf not (pays some Tax)` does not permit exceptions like `EmployedStudent SubClassOf Student and (pays some Tax)` because `EmployedStudent` would be unsatisfiable. However, in DIP one is able to "flag" the former axiom to be _defeasible_ (susceptible to overruling). 
 
 DIP is then able to provide reasoning services that derive sensible conclusions with these statements. In particular, DIP allows the user to:
@@ -17,5 +15,13 @@ DIP is then able to provide reasoning services that derive sensible conclusions 
 ## Getting Started
 
 The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item.
+
+#### Making SubClass Axioms Defeasible in Protégé
+
+##### Option 1: Manual method
+
+1. Click on the annotations button for the desired SubClass axiom in Protégé
+
+##### Option 2: Download this extension of Protégé's editor plug-in
 
 <!--The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.-->
