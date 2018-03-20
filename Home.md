@@ -54,8 +54,24 @@ Step 1. If Protégé is open, close it.
   
 Step 2. _Replace_ `protege-editor-owl.jar` in the `bundles/` directory of your Protégé Desktop installation with the [downloaded file](https://github.com/kodymoodley/defeasibleinferenceplatform/releases/download/v1.3.1/protege-editor-owl-5.2.1.jar). Backup the original `protege-editor-owl.jar` so you can revert back to it if the downloaded file does not function correctly.
 
-Step 3. Fire up Protégé again. If the plugin is correctly recognised you will see an additional button labeled "d" on each SubClass axiom in Protégé. Clicking this button will toggle the defeasibility of the axiom (it provides an automated way to add/remove the annotation described in Option 1 of this guide).
+Step 3. Fire up Protégé again. If the plugin is correctly recognised you will see an additional button labeled (d) on each SubClass axiom in Protégé. Clicking this button will toggle the defeasibility of the axiom (it provides an automated way to add/remove the annotation described in Option 1 of this guide).
 
 <img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/defeasiblebutton.png" alt="defeasible button" width="400"/><br>
+
+### Using the DIP reasoner
+
+The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item. The interface should appear as in the image below:
+
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/defeasiblebutton.png" alt="defeasible button" width="400"/><br>
+
+### Frequently asked questions (FAQs)
+
+Q: _Why doesn't DIP compute ALL the superclasses for my given class expression?_ 
+
+A: DIP will compute all _named_ (i.e. not anonymous) superclasses for the given class expression. If you would like certain anonymous superclasses to be recognized in the reasoning results, give them a name by introducing an equivalence class axiom into the ontology.
+
+Q: _Why does the colour of some classes in the ontology become red after starting the reasoner?_ 
+
+A: You have started the reasoner from the Reasoner menu in Protégé. We strongly recommend that you do NOT start the reasoner whenever you want to use DIP. As long as one of the reasoners in this menu is selected, all defeasible reasoning with your ontology is done inside the DIP tab. DIP will NOT display inferences elsewhere in Protégé. All inferences made outside of the DIP tab are solely by the _standard_ non-defeasible reasoner selected in the Reasoner menu of Protégé. In other words, these inferences are made ignoring the defeasible annotations in the ontology (i.e. treating the axioms as non-defeasible).
 
 <!--The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.-->
