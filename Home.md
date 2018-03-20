@@ -16,47 +16,46 @@ DIP is then able to provide reasoning services that derive sensible conclusions 
 
 The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item.
 
-#### Making SubClass Axioms Defeasible in Protégé
+### Making SubClass Axioms Defeasible in Protégé
 
-##### Option 1: Manual method
+**Option 1:** (Manual method)
 
-1. Click on the annotations button for the selected SubClass axiom in Protégé.
+Step 1. Click on the annotations button for the selected SubClass axiom in Protégé.
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations1.png" alt="add annotation step 1" width="350"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations1.png" alt="add annotation step 1" width="350"/><br>
 
-2. Click on the (+) button to add an annotation.
+Step 2. Click on the (+) button to add an annotation.
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations2.png" alt="add annotation step 1" width="350"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations2.png" alt="add annotation step 1" width="350"/><br>
 
-3. If there is an existing "defeasible" annotation property with IRI "http://cair.za.net/defeasible", skip to **Step 5**. If not, create this property.
+Step 3. If there is an existing "defeasible" annotation property with IRI "http://cair.za.net/defeasible", skip to **Step 5**. If not, create it.
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations3.png" alt="add annotation step 1" width="550"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations3.png" alt="add annotation step 1" width="550"/><br>
 
-4. Ensure that the created property has the same settings as pictured below by clicking on "New entity options...".
+Step 4. Ensure that the created property has the same settings as pictured below by clicking on "New entity options...".
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations4.png" alt="add annotation step 1" width="350"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations4.png" alt="add annotation step 1" width="550"/><br>
 
-5. Set the type of the defeasible annotation property to "xsd:boolean" and the value to "true".
+Step 5. Set the type of the defeasible annotation property to "xsd:boolean" and the value to "true".
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations5.png" alt="add annotation step 1" width="550"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations5.png" alt="add annotation step 1" width="550"/><br>
 
-6. Click OK to add this annotation to the selected SubClass axiom. The axiom will now be considered as defeasible by the DIP Plugin.
+Step 6. Click OK to add this annotation to the selected SubClass axiom. The axiom will now be considered as defeasible by the DIP Plugin.
 
-7. If your ontology already contains the defeasible annotation property, you can repeat Steps 1, 2, 5 and 6 for each axiom that you would like to make defeasible.
+Step 7. Once your ontology contains the defeasible annotation property, you can repeat Steps 1, 2, 5 and 6 for each axiom that you would like to make defeasible.
 
 **Note:** to make an axiom non-defeasible again, click on the (x) button to remove its defeasible annotation as shown below
 
-<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations6.png" alt="add annotation step 1" width="350"/>
+<img src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/annotations6.png" alt="add annotation step 1" width="350"/><br>
 
+**Option 2:** (Installing an [extension](https://github.com/kodymoodley/defeasibleinferenceplatform/releases/download/v1.3.1/protege-editor-owl-5.2.1.jar) to Protégé's editor plugin)
 
-##### Option 2: Download [this](https://github.com/kodymoodley/defeasibleinferenceplatform/releases/download/v1.3.1/protege-editor-owl-5.2.1.jar) extension of Protégé's editor plugin
-
-1. If Protégé is open, close it.
+Step 1. If Protégé is open, close it.
   
-2. _Replace_ `protege-editor-owl.jar` in the `bundles/` directory of your Protégé Desktop installation with the [downloaded file](https://github.com/kodymoodley/defeasibleinferenceplatform/releases/download/v1.3.1/protege-editor-owl-5.2.1.jar). It is recommended to backup the original `protege-editor-owl.jar` so you can revert back to it if the downloaded file does not function correctly.
+Step 2. _Replace_ `protege-editor-owl.jar` in the `bundles/` directory of your Protégé Desktop installation with the [downloaded file](https://github.com/kodymoodley/defeasibleinferenceplatform/releases/download/v1.3.1/protege-editor-owl-5.2.1.jar). Backup the original `protege-editor-owl.jar` so you can revert back to it if the downloaded file does not function correctly.
 
-3. Fire up Protégé again. If the plugin is correctly recognised you will see an additional button labeled 'd' on each SubClass axiom in Protégé. Clicking this button will toggle the defeasibility of the axiom (it provides an automated way to add/remove the annotation described in Option 1 of this guide).
+Step 3. Fire up Protégé again. If the plugin is correctly recognised you will see an additional button labeled "d" on each SubClass axiom in Protégé. Clicking this button will toggle the defeasibility of the axiom (it provides an automated way to add/remove the annotation described in Option 1 of this guide).
 
-<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/defeasiblebutton.png" alt="defeasible button" width="400"/>
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/defeasiblebutton.png" alt="defeasible button" width="400"/><br>
 
 <!--The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.-->
