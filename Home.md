@@ -64,7 +64,17 @@ The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. 
 
 <img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/interface_populated.png" alt="defeasible button" width="550"/><br>
 
-**Query (class expression):** in this textbox you can type in a class expression that you would like to compute the superclasses and instances for.
+The different components of the interface are described below:
+
+**Query (class expression):** in this textbox you can type in a class expression whose superclasses and instances you would like to compute. Autocompletion is also provided using the TAB key. Select a reasoning algorithm from the dropdown box. There are four to choose from and the default is "Rational Closure" which is the most cautious reasoning paradigm in the list. "Basic Relevant Closure" is bolder in deriving conclusions, and "Minimal Relevant Closure" is even bolder. "Lexicographic Closure" is bolder than "Rational Closure" but is not comparable to the other algorithms.
+
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/DIPAlgorithmSelect.png" alt="defeasible button" width="650"/><br>
+
+Once an expression is specified and a reasoning algorithm is selected, click on the "Execute" button to compute the results:
+
+**Exceptions:** the Exceptions box displays all the exceptions it finds in the ontology. That is, it identifies the left-hand-side class expressions of defeasible axioms in the ontology, for which there is evidence of exceptions. An exception can be classified into different levels. This is because exceptions themselves could also have exceptions (i.e. "exceptions-to-exceptions"). Therefore, the higher the level, the longer this "exception-to-exception" chain is for the classes displayed in this level. Some exceptions cannot have any instances in the ontology, and are classified under "Uninstantiable". These exceptions are analogous to unsatisfiable classes in ontologies without defeasible axioms.
+
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/DIPExceptionsBox.png" alt="defeasible button" width="550"/><br>
 
 ### Frequently asked questions (FAQs)
 
