@@ -60,9 +60,11 @@ Step 3. Fire up Protégé again. If the plugin is correctly recognised you will 
 
 ### Using the DIP reasoner
 
-The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item. The interface should appear as in the image below:
+The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. The component views of the plugin are also accessible via the <tt>Window->Views->DIP views</tt> menu item. The interface should look something like the image below:
 
-<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/defeasiblebutton.png" alt="defeasible button" width="400"/><br>
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/interface_populated.png" alt="defeasible button" width="550"/><br>
+
+**Query (class expression):** in this textbox you can type in a class expression that you would like to compute the superclasses and instances for.
 
 ### Frequently asked questions (FAQs)
 
@@ -73,5 +75,13 @@ A: DIP will compute all _named_ (i.e. not anonymous) superclasses for the given 
 Q: _Why does the colour of some classes in the ontology become red after starting the reasoner?_ 
 
 A: You have started the reasoner from the Reasoner menu in Protégé. We strongly recommend that you do NOT start the reasoner whenever you want to use DIP. As long as one of the reasoners in this menu is selected, all defeasible reasoning with your ontology is done inside the DIP tab. DIP will NOT display inferences elsewhere in Protégé. All inferences made outside of the DIP tab are solely by the _standard_ non-defeasible reasoner selected in the Reasoner menu of Protégé. In other words, these inferences are made ignoring the defeasible annotations in the ontology (i.e. treating the axioms as non-defeasible).
+
+Q: _Why can't DIP compute the subclasses for my given class expression?_
+
+A: The task of computing all named subclasses is theoretically more complex than computing the superclasses using DIPs algorithms. I am working on some optimisations for this task and will hopefully include this feature in the near future.
+
+Q: _Why can't I infer object property assertions from my ontology using DIP?_
+
+A: Coming soon!
 
 <!--The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.-->
