@@ -78,7 +78,11 @@ Once an expression is specified and a reasoning algorithm is selected, click on 
 
 **Super Classes & Instances:** this section in most cases will display three types of information. The "Strict" and "Typical" superclasses, as well as the "Instances" for the given class expression. "Strict" superclasses are those that follow purely from the non-defeasible axioms in the ontology, and "Typical" superclasses are those that follow from the entire ontology. Instances are potentially of two types - "Plausible" and "Definite". Plausible instances are those for which there is evidence in the ontology (albeit potentially weaker evidence, according to DIP's algorithms). Definite instances are those for which there is particularly strong evidence in the ontology, according to DIP's algorithms. Definite instances are the default type of instances and are thus are found under "Instances". Plausible instances fall under the explicitly labeled "Plausible Instances".
 
-<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/DIPResultsBox.png" alt="defeasible button" width="550"/><br>
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/DIPResultsBox.png" alt="results box" width="550"/><br>
+
+**Refreshing Exceptions List:** DIP should automatically take into account real-time changes in the ontology to update the Exceptions list. However, if the Exceptions list seems out of sync with the ontology, the user can click on the `Refresh` button in the Exceptions pane to tell DIP explicitly to recompute the list.
+
+<img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/refreshbutton.png" alt="refresh button" width="550"/><br>
 
 ### Frequently asked questions (FAQs)
 
