@@ -84,7 +84,7 @@ Once an expression is specified and a reasoning algorithm is selected, click on 
 
 Q: _Why doesn't DIP compute ALL the superclasses for my given class expression?_ 
 
-A: DIP will compute all _named_ (i.e. not anonymous) superclasses for the given class expression. If you would like certain anonymous superclasses to be recognized in the reasoning results, give them a name by introducing an equivalence class axiom into the ontology.
+A: DIP will compute all _named_ (i.e. not anonymous) superclasses for the given class expression. If you would like certain anonymous superclasses to be recognized in the reasoning results, give them a name by introducing an equivalence class axiom into the ontology. For example, if the ontology is about university students, and the query class expression is `Student and employedBy some Company`, then one might expect the typical superclass: `pays some TaxFee`. However, DIP will **not** list this class. **TIP**: add an equivalence class axiom to the ontology e.g. `TaxPayer EquivalentTo pays some TaxFee`. DIP will then be able to list `TaxPayer` as a typical superclass of `Student and employedBy some Company`.
 
 Q: _Why does the colour of some classes in the ontology become red after starting the reasoner?_ 
 
