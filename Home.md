@@ -92,11 +92,11 @@ A: DIP will compute all _named_ (i.e. not anonymous) superclasses for the given 
 
 Q: _Why does the colour of some classes in the ontology become red after starting the reasoner?_ 
 
-A: You have started the reasoner from the Reasoner menu in Protégé. We strongly recommend that you do NOT start the reasoner whenever you want to use DIP. As long as one of the reasoners in this menu is selected, all defeasible reasoning with your ontology is done inside the DIP tab. DIP will NOT display inferences elsewhere in Protégé. All inferences made outside of the DIP tab are solely by the _standard_ non-defeasible reasoner selected in the Reasoner menu of Protégé. In other words, these inferences are made ignoring the defeasible annotations in the ontology (i.e. treating the axioms as non-defeasible).
+A: We strongly recommend that you do NOT start the selected reasoner (from the Reasoner menu in Protégé) whenever you want to use DIP. As long as one of the reasoners in this menu is selected, all defeasible reasoning with your ontology is done inside the DIP tab. DIP will NOT display inferences elsewhere in Protégé. All inferences made outside of the DIP tab are made solely by the _standard_ non-defeasible reasoner selected in the Reasoner menu of Protégé. I.e., these inferences are made by ignoring the defeasible annotations in the ontology.
 
 Q: _Why can't DIP compute the subclasses for my given class expression?_
 
-A: The task of computing all named subclasses is theoretically more complex than computing the superclasses using DIPs algorithms. I am working on some optimisations for this task and will hopefully include this feature in the near future.
+A: The task of computing all named subclasses is theoretically more complex than computing the superclasses using DIPs algorithms. There are some planned optimisations for this task and this feature will hopefully be included in the near future.
 
 Q: _Why can't I infer object property assertions from my ontology using DIP?_
 
