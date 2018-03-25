@@ -66,7 +66,7 @@ The plugin can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item. 
 
 The different components of the interface are described below:
 
-**Query (class expression):** in this textbox you can type in a class expression whose superclasses and instances you would like to compute. Autocompletion is also provided using the TAB key. Select a reasoning algorithm from the dropdown box. There are four to choose from and the default is "Rational Closure" which is the most cautious reasoning paradigm in the list. "Basic Relevant Closure" is bolder in deriving conclusions, and "Minimal Relevant Closure" is even bolder. "Lexicographic Closure" is bolder than "Rational Closure" but is not comparable to the other algorithms.
+**Query (class expression):** in this textbox you can type in a class expression whose named SuperClasses and instances you would like to compute. Autocompletion is also provided using the TAB key. Select a reasoning algorithm from the dropdown box. There are four to choose from and the default is "Rational Closure" which is the most cautious reasoning paradigm in the list. "Basic Relevant Closure" is bolder in deriving conclusions, and "Minimal Relevant Closure" is even bolder. "Lexicographic Closure" is bolder than "Rational Closure" but is not directly comparable to the other algorithms in terms of its caution/boldness when deriving conclusions.
 
 <img align="center" src="https://github.com/kodymoodley/defeasibleinferenceplatform/raw/mainbranch/images/DIPAlgorithmSelect.png" alt="defeasible button" width="650"/><br>
 
